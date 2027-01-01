@@ -1,90 +1,41 @@
-# Muhammad Osama
+<img src="assets/banner.svg" alt="Muhammad Osama, Senior Full-Stack Engineer, Blockchain Architect and Tech Lead" width="100%">
 
-**Senior Full-Stack Engineer & Blockchain Architect**  
-**Tech Lead • System Design • Remote / Hybrid**
+I build web, mobile, AI and blockchain products, and take them from first requirements to production. 6+ years of experience, with contracts for clients in the USA, UK, Germany and Japan. Based in Islamabad, Pakistan, working remotely.
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=700&size=38&duration=4500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Muhammad+Osama;Senior+Full-Stack+Engineer;6%2B+years+experience" alt="Muhammad Osama typing animation" />
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge)](https://usamahafiz8-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge)](https://www.linkedin.com/in/muhammadosamaanwar/)
+[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge)](mailto:usamahafiz8@gmail.com)
 
-<br/>
+**Open to remote senior, lead and architect roles, and freelance projects.**
 
-<p align="center">
-  <a href="mailto:usamahafiz8@gmail.com">
-    <img src="https://img.shields.io/badge/✉️_usamahafiz8@gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammadosamaanwar/">
-    <img src="https://img.shields.io/badge/LinkedIn-in-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="https://github.com/muhammad-osama">
-    <img src="https://img.shields.io/badge/GitHub-muhammad--osama-black?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-  <a href="tel:+923326551460">
-    <img src="https://img.shields.io/badge/📞_+92_332_6551460-success?style=for-the-badge&logo=whatsapp&logoColor=white" alt="phone" />
-  </a>
-</p>
+## Products you can try
 
-<p align="center">
-  <strong>Islamabad, Pakistan</strong>  •  <strong>Open to remote & hybrid roles worldwide</strong>
-</p>
+| Product | What it does | Built with |
+|---|---|---|
+| **[FleetDesk](https://fleetdesk-app-ten.vercel.app)** | Car rental management: bookings, drivers, payments and maintenance | Next.js, TypeScript, PostgreSQL, Drizzle |
+| **[HR Control](https://hr-control-gamma.vercel.app)** | Employee records, leave, onboarding and approvals | Next.js, TypeScript, PostgreSQL |
+| **[Chalkora](https://cms-ashy-psi.vercel.app)** | School management: attendance, grades, timetables and fees | Next.js, TypeScript, PostgreSQL, Prisma |
 
----
+## Code you can read
 
-## Professional Snapshot
+- **[Hisab Kitab](https://github.com/Usamahafiz8/hisab-kitab-pwa)**: a business ledger that works offline, in English, Urdu and Pashto, with PDF statements. Next.js PWA.
+- **[Weather-Aware Truck Routing](https://github.com/Usamahafiz8/Weather-Aware-Truck-Routing)**: compares truck routes using the forecast for when the truck reaches each checkpoint. React and Django.
 
-- 6+ years building **scalable**, **production-grade** full-stack & blockchain systems  
-- End-to-end ownership: requirements → architecture → delivery → mentoring  
-- Strong focus on **clean code**, **system design**, **performance** and **developer experience**  
-- Led multiple long-running projects for international clients (Web2 + Web3)  
-- Currently freelancing and selectively open to **senior / lead / architect** roles
+## Blockchain work
 
----
+- **Gamisodes**: Move smart contracts for NFTs and in-game assets on Sui, working with the Mysten Labs team.
+- **Gempay**: a payment platform that turns crypto on several chains into fiat.
+- **Dalance**: a freelancing marketplace with trustless escrow on Ethereum.
 
-## Core Competencies
+## What I work with
 
-**Frontend**  
-React • Next.js • TypeScript • React Native • Tailwind • Redux Toolkit • Vite
+| Area | Tools |
+|---|---|
+| **Frontend and mobile** | React, Next.js, React Native, TypeScript, Tailwind CSS |
+| **Backend** | Node.js, NestJS, Express, GraphQL, Python (Django, Flask) |
+| **Data** | PostgreSQL, MongoDB, MySQL, Redis, Prisma, Drizzle |
+| **Blockchain** | Sui (Move), Solidity, Ethereum, Solana, Polygon |
+| **AI** | OpenAI API, LangChain, AI agents, MCP servers |
+| **Cloud** | AWS, Docker, GitHub Actions, Vercel |
 
-**Backend**  
-Node.js • NestJS • Express • Python (Flask/Django) • GraphQL • REST/HTTP
-
-**Databases & ORM**  
-PostgreSQL • MongoDB • MySQL • Redis • Prisma • TypeORM
-
-**Blockchain & Web3**  
-Sui (Move) • Ethereum • Solidity • Polygon • Solana • Smart Contracts • NFT infrastructure
-
-**Cloud & DevOps**  
-AWS (EC2, S3, …) • Docker • CI/CD • GitHub Actions • GitLab CI
-
-**Other**  
-OpenAI / GPT integration • LangChain • Agile / Scrum • Technical mentoring • Stakeholder communication
-
----
-
-## Let's Connect
-
-I'm particularly interested in:
-
-- Senior / Lead full-stack positions  
-- Blockchain architect / protocol engineering roles  
-- Technical leadership & system design heavy projects  
-- Ambitious Web3 / AI-integrated products  
-- Long-term remote / hybrid opportunities
-
-Feel free to reach out — whether it's a quick technical discussion, collaboration idea, or role discussion.
-
-📧 usamahafiz8@gmail.com  
-🔗 linkedin.com/in/muhammad-osama  
-🐱‍💻 github.com/muhammad-osama  
-📍 Islamabad, Pakistan
-
----
-
-<p align="center">
-  <em>Building clean, scalable, production-ready systems — 2019–2026</em>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Currently_Available_for_new_opportunities-38bdf8?style=for-the-badge&logo=clock&logoColor=white" alt="available" />
-</p>
+I work AI-first with Claude Code and Cursor, and review every AI-written change myself before it goes in.

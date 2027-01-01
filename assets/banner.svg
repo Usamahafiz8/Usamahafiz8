@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d">
+<title id="t">Muhammad Osama, Senior Full-Stack Engineer and Blockchain Architect</title>
+<desc id="d">Web and mobile apps connect to an API, which connects to a database, AI and blockchain.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.n{font-size:19px;font-weight:600;fill:#e2e8f0;text-anchor:middle}
+.b{fill:#111827;stroke:#2b4260;stroke-width:1.5}
+.w{fill:none;stroke:#2b4260;stroke-width:2}
+.p{fill:none;stroke:#38bdf8;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:14 186;animation:f 3.6s linear infinite}
+@keyframes f{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.p{animation:none;stroke-dasharray:none;opacity:.5}}
+</style>
+<rect width="1200" height="400" rx="18" fill="#060810"/>
+<text x="64" y="158" font-size="76" font-weight="800" letter-spacing="-2.5" fill="#fff">Muhammad</text>
+<text x="64" y="236" font-size="76" font-weight="800" letter-spacing="-2.5" fill="#38bdf8">Osama</text>
+<text x="66" y="296" font-size="29" font-weight="600" fill="#e2e8f0">Senior Full-Stack Engineer</text>
+<text x="66" y="334" font-size="29" font-weight="600" fill="#94a3b8">Blockchain Architect, Tech Lead</text>
+<g class="w"><path id="a" d="M766 130H800Q830 130 830 160V170Q830 200 860 200"/><path d="M766 270H800Q830 270 830 240V230Q830 200 860 200"/><path d="M960 200H1018"/><path d="M960 200Q990 200 990 170V130Q990 100 1018 100"/><path d="M960 200Q990 200 990 230V270Q990 300 1018 300"/></g>
+<g class="p"><path d="M766 130H800Q830 130 830 160V170Q830 200 860 200"/><path d="M766 270H800Q830 270 830 240V230Q830 200 860 200"/><path d="M960 200H1018"/><path d="M960 200Q990 200 990 170V130Q990 100 1018 100"/><path d="M960 200Q990 200 990 230V270Q990 300 1018 300"/></g>
+<rect class="b" x="656" y="102" width="110" height="56" rx="10"/><text class="n" x="711" y="137">Web</text>
+<rect class="b" x="656" y="242" width="110" height="56" rx="10"/><text class="n" x="711" y="277">Mobile</text>
+<rect x="860" y="168" width="100" height="64" rx="10" fill="#38bdf8"/><text class="n" x="910" y="207" style="fill:#060810;font-weight:700">API</text>
+<rect class="b" x="1018" y="72" width="130" height="56" rx="10"/><text class="n" x="1083" y="107">Database</text>
+<rect class="b" x="1018" y="172" width="130" height="56" rx="10"/><text class="n" x="1083" y="207">AI</text>
+<rect class="b" x="1018" y="272" width="130" height="56" rx="10"/><text class="n" x="1083" y="307">Blockchain</text>
+</svg>
